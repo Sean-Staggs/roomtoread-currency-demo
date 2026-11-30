@@ -49,18 +49,18 @@
 .sz-backdrop.sz-handoff{background:rgba(17,24,39,.62);transition:opacity .35s ease .15s}\
 .sz-close{position:fixed;top:14px;right:14px;width:28px;height:28px;border-radius:50%;border:0;background:#fff;color:#1f2937;font-size:18px;line-height:28px;cursor:pointer;box-shadow:0 1px 3px rgba(0,0,0,.25);padding:0}\
 .sz-close:hover{background:#f3f4f6}\
-.sz-modal{flex-shrink:0;margin-top:auto;display:flex;width:960px;max-width:100%;min-height:640px;background:#fff;border-radius:16px;padding:8px;gap:8px;box-shadow:0 20px 50px rgba(0,0,0,.35);transform:translateY(12px) scale(.98);transition:transform .3s cubic-bezier(.2,.8,.2,1),opacity .3s ease;opacity:0}\
+.sz-modal{flex-shrink:0;margin-top:auto;display:flex;width:920px;max-width:100%;min-height:664px;background:#fff;border-radius:24px;padding:8px;gap:8px;box-shadow:0 20px 50px rgba(0,0,0,.35);transform:translateY(12px) scale(.98);transition:transform .3s cubic-bezier(.2,.8,.2,1),opacity .3s ease;opacity:0}\
 .sz-in .sz-modal{transform:none;opacity:1}\
 .sz-modal.sz-out{transform:scale(.96);opacity:0;transition:transform .32s cubic-bezier(.4,0,.2,1),opacity .28s ease}\
 .sz-left{flex:1 1 0;display:flex;flex-direction:column;min-width:0}\
-.sz-photo{width:100%;height:300px;object-fit:cover;border-radius:12px;display:block}\
+.sz-photo{width:100%;height:289px;object-fit:cover;border-radius:16px;display:block}\
 .sz-story{padding:22px 24px 16px;display:flex;flex-direction:column;flex:1;color:#1f2937}\
 .sz-logo{width:56px;height:auto;margin-bottom:18px}\
 .sz-story h2{font-size:22px;font-weight:600;margin:0 0 12px;letter-spacing:-.01em;color:#111827}\
 .sz-story p{font-size:15px;line-height:1.5;margin:0;color:#1f2937}\
 .sz-links{margin-top:auto;padding-top:20px;font-size:12px;color:#4b5563}\
 .sz-links a{color:#4b5563;text-decoration:underline;text-underline-offset:2px}\
-.sz-right{flex:0 0 380px;border:1px solid #e5e7eb;border-radius:12px;padding:24px 24px 18px;display:flex;flex-direction:column;box-shadow:0 1px 2px rgba(0,0,0,.04)}\
+.sz-right{flex:0 0 380px;border:1px solid #e5e7eb;border-radius:12px;padding:24px 32px 18px;display:flex;flex-direction:column;box-shadow:0 1px 2px rgba(0,0,0,.04)}\
 .sz-secure{display:flex;align-items:center;gap:8px;font-size:17px;font-weight:600;color:#111827;margin-bottom:20px}\
 .sz-secure svg{width:22px;height:22px;flex:none}\
 .sz-ask{font-size:15px;font-weight:500;color:#111827;margin:0 0 4px}\
